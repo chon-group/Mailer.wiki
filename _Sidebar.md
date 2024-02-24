@@ -1,4 +1,4 @@
-- [HOME](https://github.com/chon-group/Mailer/wiki/Home)
-- [Architecture](https://github.com/chon-group/Mailer/wiki/Internal-Actions)
-  - [Internal Actions](https://github.com/chon-group/Mailer/wiki/Internal-Actions)
-  - [Advanced Internal Actions](https://github.com/chon-group/Mailer/wiki/Advanced-Internal-Actions)
+- [HOME](Home)
+- [Architecture](Internal-Actions)
+  - [Internal Actions](Internal-Actions)
+  - [Advanced Internal Actions](Advanced-Internal-Actions)
