@@ -1,4 +1,3 @@
-## _Internal Actions_
 * mailer.credentials(E,K) - set e-mail credentiais.
 * mailer.eMailService([I,p],[O,q]) - set e-mail provider configurations.
 
