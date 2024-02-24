@@ -1,5 +1,3 @@
-## _Advanced Internal Actions_
-
 * mailer.credentials(E,K) - set e-mail credentiais.
 
 _Receiving E-mail_
