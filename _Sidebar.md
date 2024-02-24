@@ -1,0 +1,4 @@
+- [HOME](Home.md)
+- [Architecture](pages/InternalActions.md)
+  - [Internal Actions](pages/InternalActions.md)
+  - [Advanced Internal Actions](pages/AdvancedInternalActions.md)
