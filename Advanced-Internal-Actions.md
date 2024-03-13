@@ -1,12 +1,13 @@
-* mailer.credentials(E,K) - set e-mail credentiais.
+* .mailer.credentials(E,K) - set e-mail credentiais.
+* .mailer.receiveEMail - execute the getting email process manually.
 
 _Receiving E-mail_
-* mailer.receivingHost(H,P,_c_) - set provider informations for read e-mail. 
-* mailer.receivingProperties(a,t,s,T,S);
+* .mailer.receivingHost(H,P,_c_) - set provider informations for read e-mail. 
+* .mailer.receivingProperties(a,t,s,T,S);
 
 _Sending E-mail_
-* mailer.sendingHost(H,P,_c_) - set provider informations for send e-mail.
-* mailer.sendingProperties(a,t,s,T,S);
+* .mailer.sendingHost(H,P,_c_) - set provider informations for send e-mail.
+* .mailer.sendingProperties(a,t,s,T,S);
 
 Where:
 * ___c___ is a number that represents the TCP port provider service;  

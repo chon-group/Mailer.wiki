@@ -1,5 +1,5 @@
-* mailer.credentials(E,K) - set e-mail credentials.
-* mailer.eMailService([I,p],[O,q]) - set e-mail provider configurations.
+* .mailer.credentials(E,K) - set e-mail credentials.
+* .mailer.eMailService([I,p],[O,q]) - set e-mail provider configurations.
 
 Where:
 * __p__ is a literal that represents the input protocol (only available option is: ___imaps___).
@@ -76,14 +76,14 @@ jason multiAgentSystem/multiAgentSystem.mas2j
 #### i) The humans can interact directly with a Jason Agent, over e-mail, since that e-mail be an KQML message.
 
 + The e-mail subject is interpreted as a KQML Illocutionary force;
-+ The content is interpreted as a KQML message.
++ The content is interpreted as AgentSpeak(L) code.
 
 Below, the human is sending the belief (___greeting___) to the agent.
 
 ![](.imgs/example_02.png)
 
 #### ii) The agent can send an e-mail to a human too
-As the agent has a belief plan in your [initial code](#iv-change-the-file-multiagentsystemsrcagtaliceasl-including-the-content-bellow-and-changing-mailercredentials-informations) (___+greeting[source(Email)]...___), it can reply to a human.
+As the agent has a belief plan in your [initial code](Internal-Actions#iv-change-the-file-multiagentsystemsrcagtaliceasl-including-the-content-below-and-changing-mailercredentials-information) (___+greeting[source(Email)]...___), it can reply to a human.
 
 ![](.imgs/example_03.png)
 
