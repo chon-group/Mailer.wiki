@@ -2,7 +2,7 @@ In this page is shown an example of communication agent-agent over an Email Serv
 To run this test, you need an email account for __each agent__.
 
 ## Creating the Agents' E-mails Accounts
-You can use ___any___ email provider, since the provider uses ___imaps___ and ___smtpOverTLS___ protocols (other cases, consult [\[1\]](Internal-Actions.md)). Below there are some instructions to use public email providers, like GMX, GMAIL, Yahoo, or FastMail:
+You can use ___any___ email provider, since the provider uses ___imaps___ and ___smtpOverTLS___ protocols (other cases, consult [\[1\]](https://github.com/chon-group/Mailer/wiki/Advanced-Internal-Actions)). Below there are some instructions to use public email providers, like GMX, GMAIL, Yahoo, or FastMail:
 
 + __GMX__, to use the GMX Email Service, you only need to create the accounts in https://www.gmx.com/mail/. 
 + __GMAIL__, to use the Google Email Service, follow the steps below:
@@ -34,7 +34,7 @@ You can use ___any___ email provider, since the provider uses ___imaps___ and __
 ## Testing the Comunication over an Email Server
 We are considering that you are using the Jason-CLI, to run this test. [How to install the Jason-CLI ?](https://jason-lang.github.io/jason/jason-cli/readme.html)
 
-1) Download the tesMailMiddleware. In a terminal, execute the commands below: 
+1) Download the project. In a terminal, execute the commands below: 
 
 ```
 wget https://github.com/chon-group/Mailer/wiki/.files/testMailMiddleware.tar.gz
