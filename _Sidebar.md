@@ -4,3 +4,4 @@
   - [Advanced Internal Actions](Advanced-Internal-Actions)
 - [Examples](TestingMiddleware)
   - [Human-Agent Interaction](Internal-Actions#2-an-example-of-human-agent-interaction)
+  - [Human teaching an agent](Internal-Actions#3-an-example-where-a-human-requests-the-execution-of-a-specific-plan-for-an-agent)
