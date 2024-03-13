@@ -2,3 +2,4 @@
 - [Architecture](Internal-Actions)
   - [Internal Actions](Internal-Actions)
   - [Advanced Internal Actions](Advanced-Internal-Actions)
+- [Examples](TestingMiddleware)
