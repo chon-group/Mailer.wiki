@@ -3,3 +3,4 @@
   - [Internal Actions](Internal-Actions)
   - [Advanced Internal Actions](Advanced-Internal-Actions)
 - [Examples](TestingMiddleware)
+  - [Human-Agent Interaction](Internal-Actions#2-an-example-of-human-agent-interaction)
