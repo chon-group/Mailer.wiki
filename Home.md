@@ -2,3 +2,9 @@ Multi-Agent Systems (MAS) are groups of autonomous agents that act in the same e
 
 ![](.imgs/schema.png)
 
+
+## Read the Mailer Whitepaper
+|[![](.imgs/researchGate.jpg)](https://www.researchgate.net/publication/385919487_Human_and_BDI-Agent_Interaction_via_KQML_Messages_over_IMAP_and_SMTP)|[![](.imgs/springer.png)](https://link.springer.com/chapter/10.1007/978-3-031-70415-4_15)|
+|:----:|:----:|
+|[Students and Researchs can request a copy at ResearchGate](https://www.researchgate.net/publication/385919487_Human_and_BDI-Agent_Interaction_via_KQML_Messages_over_IMAP_and_SMTP)|[Available at Springer Nature](https://link.springer.com/chapter/10.1007/978-3-031-70415-4_15)|
+
